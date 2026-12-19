@@ -8,5 +8,5 @@ Versions of the Khe Tre debris flow page that are still being developed. The app
 `index.html` is one file that works offline: download it and open it in a browser. New in this trial:
 
 - 2D map, north up, in place of the top view
-- moving streaks that follow the flow: blue for water, brown where sediment is more than 5% of the flow volume
+- moving streaks that follow the flow: blue for water, brown where sediment is 5% or more of the flow volume
 - flow path from the selected cell (Point tab)
